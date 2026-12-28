@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# 本地临时与打包产物
+.tmp-tool-results/
+deploy/
+*.zip
+
+# 系统
+.DS_Store
